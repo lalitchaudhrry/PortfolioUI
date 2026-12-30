@@ -1,16 +1,17 @@
 import { useRef } from 'react'
 import { person } from '../content'
-import useCoachFrames from '../lib/useCoachFrames'
+import useFrames, { frameList } from '../lib/useFrames'
 import { gsap, MOTION, useGSAP } from '../lib/gsap'
 
 const letters = (word) => [...word].map((letter, i) => <span className="letter" key={i}>{letter}</span>)
 
+const coachFrames = (small) => (small ? frameList('coach-small', 30, 2) : frameList('coach', 30))
 const kites = ['yellow', 'pink', 'orange']
 
 export default function Hero() {
   const root = useRef(null)
   const canvas = useRef(null)
-  const drawCoach = useCoachFrames(canvas)
+  const drawCoach = useFrames(canvas, coachFrames)
 
   useGSAP(() => {
     gsap.matchMedia().add(MOTION, () => {

@@ -19,9 +19,9 @@ npm run dev
 | -------------------------- | ----------------------------------------------------------------- |
 | `src/content.js`           | Every word and link on the site. Change text here                 |
 | `src/sections/`            | One file for each part of the page                                |
-| `src/lib/useCoachFrames.js`| Loads the 30 pictures of the coach and draws the right one        |
+| `src/lib/useFrames.js`     | Loads a row of pictures (coach, computer) and draws the right one |
 | `src/index.css`            | All styles, with the colours at the top                           |
-| `public/art/`              | The coach, clouds, kites and sun, all made for this site          |
+| `public/art/`              | The coach, computer, trunk, clouds and kites, all made for this site          |
 | `public/share.jpg`         | The picture people see when the link is shared                    |
 | `public/shots/`            | Screenshots of the projects                                       |
 | `public/*.pdf`             | The resume behind the download button                             |

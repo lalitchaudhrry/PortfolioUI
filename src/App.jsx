@@ -3,7 +3,6 @@ import Header from './sections/Header'
 import Hero from './sections/Hero'
 import Experience from './sections/Experience'
 import Projects from './sections/Projects'
-import LoginJourney from './sections/LoginJourney'
 import Skills from './sections/Skills'
 import Achievements from './sections/Achievements'
 import Contact from './sections/Contact'
@@ -17,7 +16,6 @@ export default function App() {
         <Hero />
         <Experience />
         <Projects />
-        <LoginJourney />
         <Skills />
         <Achievements />
         <Contact />

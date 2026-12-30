@@ -28,11 +28,10 @@ All are open source and served from this site.
 | Opening    | The letters land one by one while the coach glides in and kites go up     |
 | First scroll | The camera swings around the coach, then the clouds close over it       |
 | Mouse      | Clouds, coach and kites shift by depth                                    |
-| Experience | The sun rises behind the heading. The coach rides the line and each station board flips down                |
+| Experience | The coach drives out of a giant old computer in a marigold field while the sun rises. Below a marigold garland, it rides the line and each station board flips down |
 | Projects   | A ring of screens turns around you, and the text changes with the project |
-| One login  | The coach takes a request to the database and back, with the code at each stop |
 | Skills     | Rows of words slide in until the main ones line up and light              |
-| Achievements | Tickets are dealt onto the page                                         |
+| Achievements | Tickets fly out of a glowing travel trunk |
 | Contact    | The skills circle the coach, and the sun rises under it                   |
 
 - The camera move is 30 pictures on a canvas, loaded after the page. Phones load 15 smaller ones, and data saver loads none.
