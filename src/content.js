@@ -63,16 +63,85 @@ export const projects = [
   },
   {
     name: 'Student Management',
-    summary: 'A site for keeping student records: add, list, search and delete.',
-    part: 'I built the Spring Boot REST API in controller, service and repository layers, and the React frontend that uses it. The frontend, backend and database run as separate cloud services, with CORS set up between them.',
+    summary: 'A site for keeping student records: add, edit and delete them, or search by name, department and year.',
+    part: 'I built the Spring Boot REST API in controller, service and repository layers, and the React site that uses it. The two are hosted separately, with CORS set up between them.',
     stack: 'Java 17, Spring Boot, JPA, MySQL, React',
     live: 'https://student-management-frontend-chi-six.vercel.app',
     code: 'https://github.com/lalitchaudhrry/studentManagementBackend',
     shots: [
-      { src: '/shots/sm-list.webp', alt: 'Student records in a table, with sample data' },
-      { src: '/shots/sm-search.webp', alt: 'Search result for one student, with sample data' },
+      { src: '/shots/sm-home.webp', alt: 'Student Portal home page, yellow, with a graduation cap on a pile of books' },
+      { src: '/shots/sm-list.webp', alt: 'Student list with search, department and year filters, with sample data' },
       { src: '/shots/sm-add.webp', alt: 'Form for adding a student' },
     ],
+  },
+]
+
+// One login in SpringBites. The code is copied from the repository, with some lines left out and long lines broken.
+// `stop` is the station the coach stands at: it goes out to the database and comes back.
+export const loginStops = ['React page', 'Controller', 'Service', 'Database']
+export const login = [
+  {
+    stop: 0,
+    title: 'You press Log in',
+    text: 'The React page sends your email and password to the API as JSON.',
+    file: 'api.js',
+    code: `login: (email, password) =>
+  call('POST', '/auth/login',
+    { email, password }),`,
+  },
+  {
+    stop: 1,
+    title: 'The request arrives',
+    text: 'Spring checks that the JSON is valid, and the controller passes it to the service.',
+    file: 'AuthController.java',
+    code: `@PostMapping("/login")
+public AuthResponse login(
+    @Valid @RequestBody
+    AuthRequest request) {
+  return authService.login(request);
+}`,
+  },
+  {
+    stop: 2,
+    title: 'Your email is looked up',
+    text: 'The service tidies it first, so capital letters and extra spaces do not matter.',
+    file: 'AuthService.java',
+    code: `User user = userRepository
+    .findByEmail(
+        normalise(request.getEmail()))`,
+  },
+  {
+    stop: 3,
+    title: 'MySQL finds the row',
+    text: 'Spring Data JPA writes the SQL query from the name of the method.',
+    file: 'UserRepository.java',
+    code: `public interface UserRepository
+    extends JpaRepository<User, Long> {
+  Optional<User> findByEmail(String email);
+}`,
+  },
+  {
+    stop: 2,
+    title: 'Your password is checked',
+    text: 'BCrypt compares it with the stored hash. A wrong email and a wrong password get the same answer, so nobody can test which emails exist.',
+    file: 'AuthService.java',
+    code: `.filter(u -> passwordEncoder.matches(
+    request.getPassword(),
+    u.getPassword()))
+.orElseThrow(
+    InvalidCredentialsException::new);`,
+  },
+  {
+    stop: 0,
+    title: 'You are in',
+    text: 'The page gets a signed token with your email and role, and sends it with every later request.',
+    file: 'JwtUtil.java',
+    code: `return Jwts.builder()
+    .setSubject(email)
+    .claim("role", role)
+    .signWith(key,
+        SignatureAlgorithm.HS256)
+    .compact();`,
   },
 ]
 

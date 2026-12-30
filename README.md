@@ -21,7 +21,8 @@ npm run dev
 | `src/sections/`            | One file for each part of the page                                |
 | `src/lib/useCoachFrames.js`| Loads the 30 pictures of the coach and draws the right one        |
 | `src/index.css`            | All styles, with the colours at the top                           |
-| `public/art/`              | The coach and clouds, modelled and rendered for this site         |
+| `public/art/`              | The coach, clouds, kites and sun, all made for this site          |
+| `public/share.jpg`         | The picture people see when the link is shared                    |
 | `public/shots/`            | Screenshots of the projects                                       |
 | `public/*.pdf`             | The resume behind the download button                             |
 

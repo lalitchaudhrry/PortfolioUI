@@ -7,6 +7,17 @@ export default function Experience() {
 
   useGSAP(() => {
     gsap.matchMedia().add(MOTION, () => {
+      gsap.from('.job-sun', {
+        yPercent: 55,
+        ease: 'none',
+        scrollTrigger: { trigger: '.job', start: 'top bottom', end: 'center center', scrub: 0.5 },
+      })
+      gsap.from('.job-cloud', {
+        xPercent: -30,
+        ease: 'none',
+        scrollTrigger: { trigger: '.job', start: 'top bottom', end: 'bottom top', scrub: 0.5 },
+      })
+
       // The coach rides the line, and each station lights up as it passes.
       const ride = gsap.timeline({
         defaults: { ease: 'none' },
@@ -22,7 +33,11 @@ export default function Experience() {
   return (
     <section className="experience" id="experience" ref={root}>
       <div className="job">
-        <h2>Now at HCLTech</h2>
+        <div className="job-sun">
+          <img src="/art/sun.webp" alt="" width="1200" height="1200" />
+          <h2>Now at HCLTech</h2>
+          <img className="job-cloud" src="/art/puff-b-day.webp" alt="" width="900" height="700" loading="lazy" />
+        </div>
         <div className="job-text">
           <h3>{job.title}</h3>
           <p className="job-dates">{job.dates}</p>

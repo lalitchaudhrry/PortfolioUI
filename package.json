@@ -10,7 +10,9 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@fontsource-variable/anek-latin": "^6.0.2",
     "@fontsource-variable/archivo": "^6.0.2",
+    "@fontsource/shrikhand": "^6.0.0",
     "@gsap/react": "^2.1.2",
     "gsap": "^3.15.1",
     "react": "^19.3.1",

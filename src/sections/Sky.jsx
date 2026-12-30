@@ -3,7 +3,7 @@ import { gsap, useGSAP } from '../lib/gsap'
 
 // One fixed sky. Each time of day is a layer that fades in when its section arrives.
 const CHANGES = [
-  ['.sky-dusk', '#experience', 1],
+  ['.sky-noon', '#experience', 1],
   ['.sky-night', '#projects', 1],
   ['.sky-dawn', '#contact', 1],
 ]
@@ -23,7 +23,7 @@ export default function Sky() {
 
   return (
     <div className="sky" ref={root} aria-hidden="true">
-      <div className="sky-dusk" />
+      <div className="sky-noon" />
       <div className="sky-night" />
       <div className="sky-dawn" />
     </div>
