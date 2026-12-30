@@ -1,26 +1,27 @@
-import { Routes, Route } from 'react-router-dom'
-import Navbar from './components/layout/Navbar'
-import Footer from './components/layout/Footer'
-import Home from './pages/Home'
-import ProjectDetail from './pages/ProjectDetail'
-import NotFound from './pages/NotFound'
-import CustomCursor from './components/ui/CustomCursor'
+import Sky from './sections/Sky'
+import Header from './sections/Header'
+import Hero from './sections/Hero'
+import Experience from './sections/Experience'
+import Projects from './sections/Projects'
+import Skills from './sections/Skills'
+import Achievements from './sections/Achievements'
+import Contact from './sections/Contact'
 
-function App() {
+export default function App() {
   return (
-    <div className="min-h-screen flex flex-col bg-background text-text-primary">
-      <CustomCursor />
-      <Navbar />
-      <main className="flex-1">
-        <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/projects/:slug" element={<ProjectDetail />} />
-          <Route path="*" element={<NotFound />} />
-        </Routes>
+    <>
+      <a className="skip" href="#experience">Skip to content</a>
+      <Header />
+      <main>
+        <Hero />
+        <Experience />
+        <Projects />
+        <Skills />
+        <Achievements />
+        <Contact />
       </main>
-      <Footer />
-    </div>
+      {/* Last, because the sky changes colour when the sections above arrive. */}
+      <Sky />
+    </>
   )
 }
-
-export default App

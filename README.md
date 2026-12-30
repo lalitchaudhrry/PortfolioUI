@@ -1,16 +1,28 @@
-# React + Vite
+# Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My portfolio: a railway coach that floats through one day of sky, from my school in Aligarh to my job in Noida, with my projects on the way.
 
-Currently, two official plugins are available:
+React, Vite and GSAP. It is a static site, so it needs no server or database. Contact goes through email.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Run it
 
-## React Compiler
+```
+npm install
+npm run dev
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+`npm run build` writes the finished site to `dist/`.
 
-## Expanding the ESLint configuration
+## Where things are
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+| Path                       | What it holds                                                     |
+| -------------------------- | ----------------------------------------------------------------- |
+| `src/content.js`           | Every word and link on the site. Change text here                 |
+| `src/sections/`            | One file for each part of the page                                |
+| `src/lib/useCoachFrames.js`| Loads the 30 pictures of the coach and draws the right one        |
+| `src/index.css`            | All styles, with the colours at the top                           |
+| `public/art/`              | The coach and clouds, modelled and rendered for this site         |
+| `public/shots/`            | Screenshots of the projects                                       |
+| `public/*.pdf`             | The resume behind the download button                             |
+
+The colours, type and motion are described in [DESIGN.md](DESIGN.md).
