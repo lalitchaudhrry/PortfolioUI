@@ -15,6 +15,11 @@ export default function Contact() {
         ease: 'none',
         scrollTrigger: { trigger: root.current, start: 'top bottom', end: 'bottom bottom', scrub: 0.8 },
       })
+      gsap.from('.contact-sun', {
+        yPercent: 22,
+        ease: 'none',
+        scrollTrigger: { trigger: root.current, start: 'top bottom', end: 'bottom bottom', scrub: 0.5 },
+      })
     })
   }, { scope: root })
 
@@ -35,7 +40,8 @@ export default function Contact() {
         <img src="/art/coach.webp" alt="" width="1600" height="900" loading="lazy" />
         <Orbit side="front" />
       </div>
-      <img className="contact-cloud" src="/art/bank-b-dusk.webp" alt="" width="1600" height="533" loading="lazy" />
+      <img className="contact-sun" src="/art/sun.webp" alt="" width="1200" height="1200" loading="lazy" />
+      <img className="contact-cloud" src="/art/bank-b-day.webp" alt="" width="1200" height="400" loading="lazy" />
       <div className="contact-text">
         <h2>Write to me</h2>
         <a className="email" href={`mailto:${person.email}`}>{person.email}</a>

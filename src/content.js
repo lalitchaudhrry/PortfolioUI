@@ -63,14 +63,14 @@ export const projects = [
   },
   {
     name: 'Student Management',
-    summary: 'A site for keeping student records: add, list, search and delete.',
-    part: 'I built the Spring Boot REST API in controller, service and repository layers, and the React frontend that uses it. The frontend, backend and database run as separate cloud services, with CORS set up between them.',
+    summary: 'A site for keeping student records: add, edit and delete them, or search by name, department and year.',
+    part: 'I built the Spring Boot REST API in controller, service and repository layers, and the React site that uses it. The two are hosted separately, with CORS set up between them.',
     stack: 'Java 17, Spring Boot, JPA, MySQL, React',
     live: 'https://student-management-frontend-chi-six.vercel.app',
     code: 'https://github.com/lalitchaudhrry/studentManagementBackend',
     shots: [
-      { src: '/shots/sm-list.webp', alt: 'Student records in a table, with sample data' },
-      { src: '/shots/sm-search.webp', alt: 'Search result for one student, with sample data' },
+      { src: '/shots/sm-home.webp', alt: 'Student Portal home page, yellow, with a graduation cap on a pile of books' },
+      { src: '/shots/sm-list.webp', alt: 'Student list with search, department and year filters, with sample data' },
       { src: '/shots/sm-add.webp', alt: 'Form for adding a student' },
     ],
   },

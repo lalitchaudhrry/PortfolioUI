@@ -22,6 +22,7 @@ export default function App() {
       </main>
       {/* Last, because the sky changes colour when the sections above arrive. */}
       <Sky />
+      <div className="grain" aria-hidden="true" />
     </>
   )
 }

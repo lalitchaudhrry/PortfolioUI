@@ -71,7 +71,7 @@ export default function Projects() {
                   <p>{project.part}</p>
                   <p className="stack">{project.stack}</p>
                   <div className="buttons">
-                    <a className="button" href={project.live} target="_blank" rel="noreferrer">Open {project.name}</a>
+                    <a className="button" href={project.live} target="_blank" rel="noreferrer" aria-label={`Open ${project.name}`}>Open site</a>
                     <a className="button button-line" href={project.code} target="_blank" rel="noreferrer">View code</a>
                   </div>
                 </div>
